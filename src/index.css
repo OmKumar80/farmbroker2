@@ -65,6 +65,7 @@
 
     --glass-bg: 217 33% 17% / 0.7;
     --glass-border: 0 0% 100% / 0.1;
+    --background: oklch(0 0 0);
   }
 }
 
